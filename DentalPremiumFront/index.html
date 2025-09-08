@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Odontogram</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body class="dark:bg-gray-900">
+    <!-- Inline SVG sa simbolima, skriveno u DOM-u -->
+    <svg style="display: none">
+      <!-- Primer definicije simbola za zub 11 lateralni -->
+      <symbol id="upper-11-lateral" viewBox="0 0 40 60">
+        <path
+          d="M10 20 Q20 5 30 20 Q35 30 30 40 L25 55 Q20 58 15 55 L10 40 Q5 30 10 20"
+          fill="#FCECD2"
+          stroke="#B78B50"
+          stroke-width="1"
+        />
+      </symbol>
+      <!-- Primer definicije simbola za zub 11 okluzalni -->
+      <symbol id="upper-11-occlusal" viewBox="0 0 50 50">
+        <circle
+          cx="25"
+          cy="25"
+          r="20"
+          fill="#FCECD2"
+          stroke="#B78B50"
+          stroke-width="1"
+        />
+      </symbol>
+      <!-- Dodaj ovde ostale <symbol> definicije po potrebi -->
+    </svg>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+using AutoMapper;
+using DentalPremiumBack.Models;
+using DentalPremiumBack.DTOs;
+
+public class OdontogramProfile : Profile
+{
+    public OdontogramProfile()
+    {
+      // ToothSketch  ➜  SketchReadDto
+        CreateMap<ToothSketch, SketchReadDto>()
+            // eksplicitno mapiramo jer se svojstva zovu drugačije
+            .ForMember(d => d.SketchId , o => o.MapFrom(s => s.SketchId))
+            .ForMember(d => d.SvgPath  , o => o.MapFrom(s => s.Path))       // ili s.SvgPath ako tako zoveš
+            .ForMember(d => d.When     , o => o.MapFrom(s => s.CreatedAt))
+            .ReverseMap();                          // (opciono)
+
+        // ToothState  ➜  ToothStateDto
+        CreateMap<ToothState, ToothStateDto>()
+            // ova tri imaju isto ime → AutoMapper zna sam;
+            // ali SVE sketch-e će povući jer već imamo mapu gore
+            .ForMember(d => d.Sketches , o => o.MapFrom(s => s.Sketches));
+
+        // DentalRecord  ➜  RecordDto
+        CreateMap<DentalRecord, RecordDto>()
+            .ForMember(d => d.States , o => o.MapFrom(s => s.ToothStates));
+    }
+    
+}

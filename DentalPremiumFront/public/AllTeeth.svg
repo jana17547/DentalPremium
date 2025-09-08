@@ -1,0 +1,192 @@
+<!-- AllTeeth.svg -->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="0"
+  height="0"
+  style="position:absolute"
+>
+  <!-- 
+    Ovo su simboli za zube. 
+    Za svaki zub (npr. 11) definisana su dva <symbol>:
+    - #upper-11-lateral
+    - #upper-11-occlusal
+    Putanje su demonstrativne i ne predstavljaju savršenu anatomiju.
+  -->
+
+  <!-- GORNJA VILICA, KVADRANT 1 (11 do 18) -->
+  <symbol id="upper-11-lateral" viewBox="0 0 40 60">
+    <path
+      d="M10 20 Q20 5 30 20 Q35 30 30 40 L25 55 Q20 58 15 55 L10 40 Q5 30 10 20"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+  <symbol id="upper-11-occlusal" viewBox="0 0 50 50">
+    <circle cx="25" cy="25" r="20" fill="#FCECD2" stroke="#B78B50" stroke-width="1"/>
+  </symbol>
+
+  <symbol id="upper-12-lateral" viewBox="0 0 40 60">
+    <path
+      d="M12 20 Q20 3 28 20 Q33 30 28 40 L22 55 Q20 58 18 55 L12 40 Q7 30 12 20"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+  <symbol id="upper-12-occlusal" viewBox="0 0 50 50">
+    <path
+      d="M10,10 L40,10 L40,40 L10,40 Z"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+
+  <symbol id="upper-13-lateral" viewBox="0 0 40 60">
+    <path
+      d="M12 20 Q20 3 28 20 Q33 30 28 40 L22 55 Q20 58 18 55 L12 40 Q7 30 12 20"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+  <symbol id="upper-13-occlusal" viewBox="0 0 50 50">
+    <path
+      d="M15,10 L35,10 L30,40 L20,40 Z"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+
+  <symbol id="upper-14-lateral" viewBox="0 0 40 60">
+    <path
+      d="M10 22 Q20 8 30 22 Q35 32 30 42 L25 55 Q20 58 15 55 L10 42 Q5 32 10 22"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+  <symbol id="upper-14-occlusal" viewBox="0 0 50 50">
+    <path
+      d="M10,15 Q25,0 40,15 L35,40 L15,40 Z"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+
+  <symbol id="upper-15-lateral" viewBox="0 0 40 60">
+    <path
+      d="M10 22 Q20 8 30 22 Q35 32 30 42 L25 55 Q20 58 15 55 L10 42 Q5 32 10 22"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+  <symbol id="upper-15-occlusal" viewBox="0 0 50 50">
+    <path
+      d="M10,15 Q25,0 40,15 Q40,40 10,40 Z"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+
+  <symbol id="upper-16-lateral" viewBox="0 0 40 60">
+    <path
+      d="M10 25 Q20 10 30 25 Q35 35 30 45 L25 55 Q20 58 15 55 L10 45 Q5 35 10 25"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+  <symbol id="upper-16-occlusal" viewBox="0 0 50 50">
+    <path
+      d="M10,20 Q25,5 40,20 Q40,40 10,40 Z"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+
+  <symbol id="upper-17-lateral" viewBox="0 0 40 60">
+    <path
+      d="M10 25 Q20 10 30 25 Q35 35 30 45 L25 55 Q20 58 15 55 L10 45 Q5 35 10 25"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+  <symbol id="upper-17-occlusal" viewBox="0 0 50 50">
+    <path
+      d="M10,20 Q25,5 40,20 Q40,40 10,40 Z"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+
+  <symbol id="upper-18-lateral" viewBox="0 0 40 60">
+    <path
+      d="M10 25 Q20 10 30 25 Q35 35 30 45 L25 55 Q20 58 15 55 L10 45 Q5 35 10 25"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+  <symbol id="upper-18-occlusal" viewBox="0 0 50 50">
+    <path
+      d="M10,20 Q25,5 40,20 Q40,40 10,40 Z"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+
+  <!-- GORNJA VILICA, KVADRANT 2 (21 do 28) -->
+  <!-- ... Na isti način definiši: upper-21-lateral, upper-21-occlusal, itd. -->
+  <!-- U nastavku samo ću prikazati jedan primer, a ostale zube (22..28) iskopiraj i prilagodi. -->
+
+  <symbol id="upper-21-lateral" viewBox="0 0 40 60">
+    <path
+      d="M10 20 Q20 5 30 20 Q35 30 30 40 L25 55 Q20 58 15 55 L10 40 Q5 30 10 20"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+  <symbol id="upper-21-occlusal" viewBox="0 0 50 50">
+    <circle cx="25" cy="25" r="20" fill="#FCECD2" stroke="#B78B50" stroke-width="1"/>
+  </symbol>
+
+  <!-- ... i tako za 22, 23, 24, 25, 26, 27, 28 -->
+
+  <!-- DONJA VILICA, KVADRANT 3 (31 do 38) -->
+  <!-- ... Isto tako: lower-31-lateral, lower-31-occlusal, itd. -->
+
+  <symbol id="lower-31-lateral" viewBox="0 0 40 60">
+    <path
+      d="M12 20 Q20 3 28 20 Q33 30 28 40 L22 55 Q20 58 18 55 L12 40 Q7 30 12 20"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+  <symbol id="lower-31-occlusal" viewBox="0 0 50 50">
+    <path
+      d="M10,10 L40,10 L40,40 L10,40 Z"
+      fill="#FCECD2"
+      stroke="#B78B50"
+      stroke-width="1"
+    />
+  </symbol>
+
+  <!-- ... i tako do 38 -->
+
+  <!-- DONJA VILICA, KVADRANT 4 (41 do 48) -->
+  <!-- ... Na isti način definisati. -->
+
+</svg>

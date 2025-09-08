@@ -1,0 +1,365 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\5\\13_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\5\\13_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\5\\14_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\5\\14_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\5\\15_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\5\\15_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\5\\16_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\5\\16_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\5\\17_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\5\\17_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\5\\18_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\5\\18_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\5\\31_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\5\\31_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\5\\33_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\5\\33_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\13_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\13_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\13_root.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\13_root.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\14_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\14_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\14_root.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\14_root.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\15_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\15_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\15_root.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\15_root.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\16_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\16_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\16_root.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\16_root.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\17_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\17_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\17_root.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\17_root.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\18_crown.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\18_crown.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\teeth\\6\\18_root.png",
+      "PackagePath": "staticwebassets\\teeth\\6\\18_root.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\11.png",
+      "PackagePath": "staticwebassets\\templates\\11.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\11g.png",
+      "PackagePath": "staticwebassets\\templates\\11g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\12.png",
+      "PackagePath": "staticwebassets\\templates\\12.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\12g.png",
+      "PackagePath": "staticwebassets\\templates\\12g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\13.png",
+      "PackagePath": "staticwebassets\\templates\\13.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\13g.png",
+      "PackagePath": "staticwebassets\\templates\\13g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\14.png",
+      "PackagePath": "staticwebassets\\templates\\14.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\14g.png",
+      "PackagePath": "staticwebassets\\templates\\14g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\15.png",
+      "PackagePath": "staticwebassets\\templates\\15.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\15g.png",
+      "PackagePath": "staticwebassets\\templates\\15g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\16.png",
+      "PackagePath": "staticwebassets\\templates\\16.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\16g.png",
+      "PackagePath": "staticwebassets\\templates\\16g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\17.png",
+      "PackagePath": "staticwebassets\\templates\\17.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\17g.png",
+      "PackagePath": "staticwebassets\\templates\\17g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\18.png",
+      "PackagePath": "staticwebassets\\templates\\18.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\18g.png",
+      "PackagePath": "staticwebassets\\templates\\18g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\21.png",
+      "PackagePath": "staticwebassets\\templates\\21.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\21g.png",
+      "PackagePath": "staticwebassets\\templates\\21g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\22.png",
+      "PackagePath": "staticwebassets\\templates\\22.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\22g.png",
+      "PackagePath": "staticwebassets\\templates\\22g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\23.png",
+      "PackagePath": "staticwebassets\\templates\\23.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\23g.png",
+      "PackagePath": "staticwebassets\\templates\\23g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\24.png",
+      "PackagePath": "staticwebassets\\templates\\24.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\24g.png",
+      "PackagePath": "staticwebassets\\templates\\24g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\25.png",
+      "PackagePath": "staticwebassets\\templates\\25.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\25g.png",
+      "PackagePath": "staticwebassets\\templates\\25g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\26.png",
+      "PackagePath": "staticwebassets\\templates\\26.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\26g.png",
+      "PackagePath": "staticwebassets\\templates\\26g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\27.png",
+      "PackagePath": "staticwebassets\\templates\\27.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\27g.png",
+      "PackagePath": "staticwebassets\\templates\\27g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\28.png",
+      "PackagePath": "staticwebassets\\templates\\28.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\28g.png",
+      "PackagePath": "staticwebassets\\templates\\28g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\31.png",
+      "PackagePath": "staticwebassets\\templates\\31.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\31g.png",
+      "PackagePath": "staticwebassets\\templates\\31g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\32.png",
+      "PackagePath": "staticwebassets\\templates\\32.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\32g.png",
+      "PackagePath": "staticwebassets\\templates\\32g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\33.png",
+      "PackagePath": "staticwebassets\\templates\\33.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\33g.png",
+      "PackagePath": "staticwebassets\\templates\\33g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\34.png",
+      "PackagePath": "staticwebassets\\templates\\34.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\34g.png",
+      "PackagePath": "staticwebassets\\templates\\34g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\35.png",
+      "PackagePath": "staticwebassets\\templates\\35.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\35g.png",
+      "PackagePath": "staticwebassets\\templates\\35g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\36.png",
+      "PackagePath": "staticwebassets\\templates\\36.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\36g.png",
+      "PackagePath": "staticwebassets\\templates\\36g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\37.png",
+      "PackagePath": "staticwebassets\\templates\\37.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\37g.png",
+      "PackagePath": "staticwebassets\\templates\\37g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\38.png",
+      "PackagePath": "staticwebassets\\templates\\38.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\38g.png",
+      "PackagePath": "staticwebassets\\templates\\38g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\41.png",
+      "PackagePath": "staticwebassets\\templates\\41.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\41g.png",
+      "PackagePath": "staticwebassets\\templates\\41g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\42.png",
+      "PackagePath": "staticwebassets\\templates\\42.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\42g.png",
+      "PackagePath": "staticwebassets\\templates\\42g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\43.png",
+      "PackagePath": "staticwebassets\\templates\\43.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\43g.png",
+      "PackagePath": "staticwebassets\\templates\\43g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\44.png",
+      "PackagePath": "staticwebassets\\templates\\44.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\44g.png",
+      "PackagePath": "staticwebassets\\templates\\44g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\45.png",
+      "PackagePath": "staticwebassets\\templates\\45.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\45g.png",
+      "PackagePath": "staticwebassets\\templates\\45g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\46.png",
+      "PackagePath": "staticwebassets\\templates\\46.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\46g.png",
+      "PackagePath": "staticwebassets\\templates\\46g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\47.png",
+      "PackagePath": "staticwebassets\\templates\\47.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\47g.png",
+      "PackagePath": "staticwebassets\\templates\\47g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\48.png",
+      "PackagePath": "staticwebassets\\templates\\48.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\48g.png",
+      "PackagePath": "staticwebassets\\templates\\48g.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\Implant_d.png",
+      "PackagePath": "staticwebassets\\templates\\Implant_d.png"
+    },
+    {
+      "Id": "C:\\Users\\janaa\\OneDrive\\Radna površina\\Dental\\DentalPremiumBack\\wwwroot\\templates\\Implant_g.png",
+      "PackagePath": "staticwebassets\\templates\\Implant_g.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DentalPremiumBack.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.DentalPremiumBack.props",
+      "PackagePath": "build\\DentalPremiumBack.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.DentalPremiumBack.props",
+      "PackagePath": "buildMultiTargeting\\DentalPremiumBack.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.DentalPremiumBack.props",
+      "PackagePath": "buildTransitive\\DentalPremiumBack.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
